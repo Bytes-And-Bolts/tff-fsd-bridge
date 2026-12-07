@@ -3,30 +3,30 @@
     "archived" : false,
     "closed" : false,
     "id" : 437972,
-    "lastPostedAt" : "2026-12-06T03:59:30Z",
+    "lastPostedAt" : "2026-12-07T05:08:26Z",
     "part" : 6,
     "title" : "Tesla Assisted Driving (TAD, ehem. FSD) (Teil 6)",
     "url" : "https://tff-forum.de/t/-/437972"
   },
   "collection_complete" : true,
   "coverage" : {
-    "earliest_post" : "2026-12-04T06:00:21Z",
-    "from" : "2026-12-04T05:31:01Z",
-    "latest_post" : "2026-12-06T03:59:30Z",
-    "post_count" : 261,
-    "to" : "2026-12-06T05:31:01Z"
+    "earliest_post" : "2026-12-05T06:12:43Z",
+    "from" : "2026-12-05T05:30:03Z",
+    "latest_post" : "2026-12-07T05:08:26Z",
+    "post_count" : 185,
+    "to" : "2026-12-07T05:30:03Z"
   },
   "error_code" : null,
   "error_message" : null,
-  "generated_at" : "2026-12-06T05:31:01Z",
+  "generated_at" : "2026-12-07T05:30:03Z",
   "last_fetch_success" : true,
-  "last_upload_at" : "2026-12-06T05:49:05Z",
+  "last_upload_at" : "2026-12-07T05:33:02Z",
   "last_upload_success" : true,
   "latest_post" : {
-    "author" : "Robert1982",
-    "createdAt" : "2026-12-06T03:59:30Z",
-    "postNumber" : 4966
+    "author" : "BernhardLeopold",
+    "createdAt" : "2026-12-07T05:08:26Z",
+    "postNumber" : 5043
   },
-  "post_count" : 261,
-  "run_id" : "C6C11DF5-14DF-4DB0-9CC6-569FF170C71F"
+  "post_count" : 185,
+  "run_id" : "89336C1D-60F9-48AB-AE2F-03868AE8EC6E"
 }
