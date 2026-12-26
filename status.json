@@ -3,30 +3,30 @@
     "archived" : false,
     "closed" : false,
     "id" : 447985,
-    "lastPostedAt" : "2026-12-25T17:02:57Z",
+    "lastPostedAt" : "2026-12-26T20:10:24Z",
     "part" : 7,
     "title" : "TAD/FSD - Änderungen und Neuigkeiten (Teil 7)",
     "url" : "https://tff-forum.de/t/-/447985"
   },
   "collection_complete" : true,
   "coverage" : {
-    "earliest_post" : "2026-12-24T07:14:07Z",
-    "from" : "2026-12-24T07:07:22Z",
-    "latest_post" : "2026-12-26T07:00:24Z",
-    "post_count" : 664,
-    "to" : "2026-12-26T07:07:22Z"
+    "earliest_post" : "2026-12-24T23:55:04Z",
+    "from" : "2026-12-24T22:28:32Z",
+    "latest_post" : "2026-12-26T20:52:33Z",
+    "post_count" : 90,
+    "to" : "2026-12-26T22:28:32Z"
   },
   "error_code" : null,
   "error_message" : null,
-  "generated_at" : "2026-12-26T07:07:22Z",
+  "generated_at" : "2026-12-26T22:28:32Z",
   "last_fetch_success" : true,
-  "last_upload_at" : "2026-12-26T07:07:53Z",
+  "last_upload_at" : "2026-12-26T22:29:11Z",
   "last_upload_success" : true,
   "latest_post" : {
-    "author" : "T3sLA",
-    "createdAt" : "2026-12-26T07:00:24Z",
-    "postNumber" : 4330
+    "author" : "StefanD",
+    "createdAt" : "2026-12-26T20:52:33Z",
+    "postNumber" : 4359
   },
-  "post_count" : 664,
-  "run_id" : "7AEAB6BC-D6D9-4439-B3DB-55E60EC95FBE"
+  "post_count" : 90,
+  "run_id" : "83673BAA-2D3E-483B-96FD-B951055F1CAC"
 }
