@@ -10,23 +10,23 @@
   },
   "collection_complete" : true,
   "coverage" : {
-    "earliest_post" : "2026-12-30T10:27:00Z",
-    "from" : "2026-12-30T05:30:03Z",
-    "latest_post" : "2026-12-31T22:44:14Z",
-    "post_count" : 8,
-    "to" : "2027-01-01T05:30:03Z"
+    "earliest_post" : "2026-12-31T12:12:28Z",
+    "from" : "2026-12-31T05:30:05Z",
+    "latest_post" : "2027-01-01T13:39:48Z",
+    "post_count" : 3,
+    "to" : "2027-01-02T05:30:05Z"
   },
   "error_code" : null,
   "error_message" : null,
-  "generated_at" : "2027-01-01T05:30:03Z",
+  "generated_at" : "2027-01-02T05:30:05Z",
   "last_fetch_success" : true,
-  "last_upload_at" : "2027-01-01T05:31:16Z",
+  "last_upload_at" : "2027-01-02T05:31:19Z",
   "last_upload_success" : true,
   "latest_post" : {
-    "author" : "StefanD",
-    "createdAt" : "2026-12-31T22:44:14Z",
-    "postNumber" : 4410
+    "author" : "T3sLA",
+    "createdAt" : "2027-01-01T13:39:48Z",
+    "postNumber" : 4411
   },
-  "post_count" : 8,
-  "run_id" : "DF298078-6D2C-43E0-842C-FA74077DC747"
+  "post_count" : 3,
+  "run_id" : "C76F67B4-BDBE-4427-9994-6E4F0F8578AC"
 }
